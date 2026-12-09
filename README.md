@@ -42,6 +42,20 @@ The shopping cart demonstrates the intended shopping experience. Live payment pr
 ## 🌐 Live Website
 
 [Visit Little Treasures SA](https://pixel-perfect-picture-match-7249.lovable.app)
+
+## 🖼️ Project Screenshots
+
+### Homepage
+![Homepage](Screenshots/Homepage.png)
+
+### Product Catalogue
+![Product Catalogue](Screenshots/Product%20Catalogue.png)
+
+### Shop All
+![Shop All](Screenshots/Shop%20All.png)
+
+### Mobile View
+![Mobile View](Screenshots/Mobile_view.png)
 ## 📚 Skills & Learning Outcomes
 
 Through this project, I gained practical experience in:
