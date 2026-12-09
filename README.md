@@ -39,6 +39,9 @@ This project is currently an e-commerce prototype.
 
 The shopping cart demonstrates the intended shopping experience. Live payment processing, order management and production checkout functionality are not yet implemented.
 
+## 🌐 Live Website
+
+[Visit Little Treasures SA](https://pixel-perfect-picture-match-7249.lovable.app)
 ## 📚 Skills & Learning Outcomes
 
 Through this project, I gained practical experience in:
